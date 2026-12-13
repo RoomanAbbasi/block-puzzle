@@ -1,5 +1,9 @@
 # 🧩 Block Puzzle
 
+<p align="center">
+  <img src="screenshots/menu.png" alt="Block Puzzle main menu over a game in progress" width="380">
+</p>
+
 A falling-block puzzle game with a dark, minimal design, built with HTML, CSS and vanilla JavaScript. No libraries, no audio files.
 
 ## Features
@@ -20,6 +24,9 @@ A falling-block puzzle game with a dark, minimal design, built with HTML, CSS an
 | ↓ | Soft drop |
 | Space | Hard drop |
 | P or Esc | Pause |
+
+## Play Online
+https://roomanabbasi.github.io/block-puzzle/
 
 ## How to Run
 Download the files into one folder and open `index.html` in your browser.
