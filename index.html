@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
+  <title>Block Puzzle — Rooman Abbasi</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+<main class="app">
+  <header>
+    <div><div class="tag">Block Puzzle</div><h1>Stack it up<span>.</span></h1></div>
+    <canvas id="nx" width="72" height="72"></canvas>
+  </header>
+  <div class="stats">
+    <div class="card"><span>Score</span><b id="score">0</b></div>
+    <div class="card"><span>Level</span><b id="level">1</b></div>
+    <div class="card"><span>Lines</span><b id="lines">0</b></div>
+  </div>
+  <div class="wrap" id="wrap">
+    <canvas id="cv" width="300" height="600"></canvas>
+    <div id="toast"></div>
+    <div id="menu" class="menu"></div>
+  </div>
+  <div class="pad">
+    <button data-k="left">◀</button><button data-k="rot">⟳</button><button data-k="right">▶</button>
+    <button data-k="down">▼</button><button data-k="drop" class="wide">DROP</button><button data-k="pause">❚❚</button>
+  </div>
+  <footer><b>RA<span>.</span></b><i>← → move · ↑ rotate · ↓ soft · Space drop · P pause</i></footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
